@@ -17,9 +17,11 @@ The [**Community-Centered Computing Lab (C3 Lab)**](https://msu-denver.github.io
 
 A statewide sustainability-data platform integrating AI, geospatial systems, and natural language interaction. Features **Bili**, an AI-powered sustainability assistant that makes Colorado's environmental data accessible to all.
 
-**Repositories:** [bili-core](https://github.com/msu-denver/bili-core) • [sustainability-hub](https://github.com/msu-denver/sustainability-hub) • [sustainability-hub-engine](https://github.com/msu-denver/sustainability-hub-engine)
+**Principal Investigator:** [Dr. Daniel Pittman](https://www.linkedin.com/in/danpittman1/)
 
-#### 🎓 [RILE Connect](https://github.com/msu-denver/rile-connect-website)
+**Repository:** [bili-core](https://github.com/msu-denver/bili-core)
+
+#### 🎓 RILE Connect
 *SIPA GovGrants • $496K • 2026-2027*
 
 A statewide digital platform connecting K-12 schools, higher education institutions, nonprofits, and industry partners across Colorado to strengthen STEM education and workforce development pathways.
@@ -57,7 +59,7 @@ Faculty research spans multiple areas including AI/ML, cybersecurity, data scien
 
 The department facilitates academic connections with the [MSU Denver Cybersecurity Center](https://www.msudenver.edu/cybersecurity-center/) by hosting repositories for collaborative projects, including:
 
-- **Cyberrunners** - MSU Denver's competitive cybersecurity team
+- **[Cyberrunners](https://roadrunnerlink.msudenver.edu/organization/google)** - MSU Denver's competitive cybersecurity team ([GitHub](https://github.com/msu-denver/cyberrunners))
 - Projects supporting [Centurion Secured](https://centurionsecured.com/) - Student-run SOC providing real security monitoring to Colorado clients
 
 ---
