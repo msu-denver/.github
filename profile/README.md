@@ -59,7 +59,7 @@ Faculty research spans multiple areas including AI/ML, cybersecurity, data scien
 
 The department facilitates academic connections with the [MSU Denver Cybersecurity Center](https://www.msudenver.edu/cybersecurity-center/) by hosting repositories for collaborative projects, including:
 
-- **[Cyberrunners](https://roadrunnerlink.msudenver.edu/organization/google)** - MSU Denver's competitive cybersecurity team ([GitHub](https://github.com/msu-denver/cyberrunners))
+- **[CyberRunners](https://roadrunnerlink.msudenver.edu/organization/google)** - MSU Denver's competitive cybersecurity team ([GitHub](https://github.com/msu-denver/cyberrunners))
 - Projects supporting [Centurion Secured](https://centurionsecured.com/) - Student-run SOC providing real security monitoring to Colorado clients
 
 ---
