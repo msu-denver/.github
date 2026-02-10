@@ -99,4 +99,4 @@ Students in the C3 Lab and across the department gain hands-on experience with:
 
 ---
 
-*The Department of Computer Sciences is part of CACED (College of Aerospace, Computing, Engineering, and Design) at Metropolitan State University of Denver, an open-access institution serving the Denver metro area.*
+*The Department of Computer Sciences is part of [CACED (College of Aerospace, Computing, Engineering, and Design)](https://www.msudenver.edu/aerospace-computing-engineering-design/) at Metropolitan State University of Denver, an open-access institution serving the Denver metro area.*
